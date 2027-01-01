@@ -1,18 +1,18 @@
 -r requirements.txt
-azure-identity==1.27.0
-openai==3.60.0
+azure-identity==1.27.1
+openai==3.76.1
 azure-search-documents==12.1.0
 azure-storage-blob==12.31.1
-python-dotenv==1.2.4
-azure-cosmos==4.17.1
+python-dotenv==1.2.5
+azure-cosmos==4.17.2
 quart==0.23.1
-uvicorn==0.55.0
+uvicorn==0.58.0
 aiohttp==3.14.5
 quart-session==3.0.0
-pymssql==2.4.6
+pymssql==2.6.0
 httpx==0.29.0
 flake8==7.5.0
-black==26.10.1
+black==26.12.0
 autoflake==2.4.0
 isort==9.0.2
 pytest-asyncio==1.5.0
